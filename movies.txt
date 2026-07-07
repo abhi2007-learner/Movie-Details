@@ -1,0 +1,8 @@
+Movie Name: flying jatt
+Director: remo d souza
+Rating: 9.0
+
+Movie Name: chicchore
+Director: aamir
+Rating: 10.0
+
